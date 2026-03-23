@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/parthi-yoga-love/static/css/main.67fb7b65.css",
+    "main.js": "/parthi-yoga-love/static/js/main.eec257f9.js",
+    "index.html": "/parthi-yoga-love/index.html",
+    "main.67fb7b65.css.map": "/parthi-yoga-love/static/css/main.67fb7b65.css.map",
+    "main.eec257f9.js.map": "/parthi-yoga-love/static/js/main.eec257f9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.67fb7b65.css",
+    "static/js/main.eec257f9.js"
+  ]
+}
